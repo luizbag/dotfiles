@@ -17,10 +17,8 @@
   '(better-defaults
     markdown-mode
     zenburn-theme
-    elpy
-    flycheck
-    py-autopep8
     wc-mode
+    magit
     neotree))
 
 (mapc #'(lambda (package)
@@ -67,16 +65,6 @@
 (global-set-key [f8] 'neotree-toggle)
 (setq neo-smart-open t)
 
-;; python
-(elpy-enable)
-
-(when (require 'flycheck nil t)
-  (setq elpy-modules (delq 'elpy-module-flymake elpy-modules))
-  (add-hook 'elpy-mode-hook 'flycheck-mode))
-
-(use-package py-autopep8
-  :hook ((python-mode) . py-autopep8-mode))
-
 (custom-set-variables
  ;; custom-set-variables was added by Custom.
  ;; If you edit it by hand, you could mess it up, so be careful.
@@ -89,13 +77,13 @@
  '(global-display-line-numbers-mode t)
  '(make-backup-files nil)
  '(menu-bar-mode nil)
- '(package-selected-packages
-   '(flycheck zenburn-theme wc-mode neotree monokai-theme markdown-mode elpy better-defaults))
+ '(package-selected-packages)
  '(tool-bar-mode nil)
+ '(truncate-lines nil)
  '(vc-make-backup-files nil))
 (custom-set-faces
  ;; custom-set-faces was added by Custom.
  ;; If you edit it by hand, you could mess it up, so be careful.
  ;; Your init file should contain only one such instance.
  ;; If there is more than one, they won't work right.
- '(default ((t (:family "JetBrains Mono" :foundry "JB" :slant normal :weight normal :height 128 :width normal)))))
+ '(default ((t (:family "JetBrains Mono" :foundry "JB" :slant normal :weight normal :height 143 :width normal)))))
