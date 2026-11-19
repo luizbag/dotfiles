@@ -14,7 +14,7 @@
 			 ,tickler-file))
 
 (setq org-capture-templates `(("j" "Journal" entry
-			       (file+datetree ,journal-file)
+			       (file+olp+datetree ,journal-file)
 			       "* %?\nEntered on %U\n  %i\n  %a")
 			      ("t" "Todo [inbox]" entry
 			       (file+headline ,inbox-file "Tarefas")
