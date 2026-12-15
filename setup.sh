@@ -40,6 +40,10 @@ for p in \
   backup_if_needed "$HOME/$p"
 done
 
+# Remove stale zim generated files so the new .zimrc takes effect
+rm -f "$HOME/.zim/init.zsh" "$HOME/.zim/login_init.zsh"
+rm -f "$HOME"/.zcompdump* 2>/dev/null || true
+
 # Symlink all dotfiles into $HOME
 stow -d "$STOW_DIR" -t "$HOME" "$STOW_PKG"
 
