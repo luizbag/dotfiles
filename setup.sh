@@ -2,8 +2,6 @@
 set -euo pipefail
 
 REPO_DIR="$(cd "$(dirname "$0")" && pwd)"
-STOW_DIR="$(dirname "$REPO_DIR")"
-STOW_PKG="$(basename "$REPO_DIR")"
 
 # Submodules (tmux plugins) - best effort
 git -C "$REPO_DIR" submodule init || true
@@ -45,7 +43,8 @@ rm -f "$HOME/.zim/init.zsh" "$HOME/.zim/login_init.zsh"
 rm -f "$HOME"/.zcompdump* 2>/dev/null || true
 
 # Symlink all dotfiles into $HOME
-stow -d "$STOW_DIR" -t "$HOME" "$STOW_PKG"
+cd "$REPO_DIR"
+stow -t "$HOME" .
 
 # Copy (not symlink) .local, including bundled fonts
 cp -R "$REPO_DIR/.local" "$HOME"
