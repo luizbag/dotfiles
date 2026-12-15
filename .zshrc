@@ -105,6 +105,8 @@ fi
 source ${ZIM_HOME}/init.zsh
 # }}} End configuration added by Zim Framework install
 
+export PATH="$HOME/.local/bin:$PATH"
+
 eval "$(oh-my-posh init zsh --config ~/.config/omp/base.toml)"
 #eval "$(oh-my-posh init zsh)"
 
