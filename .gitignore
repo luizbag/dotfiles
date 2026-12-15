@@ -8,3 +8,15 @@ url
 transient
 eln-cache
 *~
+oh-my-posh
+
+# zsh / zim generated
+.zcompdump*
+.zcompcache/
+.zsh_history
+.zhistory
+.zim/
+*.zwc
+
+# vim generated
+.vim/.netrwhist

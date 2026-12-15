@@ -1,0 +1,9 @@
+^\.git$
+^\.gitignore$
+^\.gitmodules$
+^\.stow-local-ignore$
+^README\.md$
+^LICENSE$
+^setup\.sh$
+^\.local$
+^oh-my-posh$

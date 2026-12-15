@@ -1,0 +1,12 @@
+# zsh aliases (portable subset of former .bash_aliases)
+
+export CHROME_BIN=/usr/bin/chromium-browser
+
+alias edit="emacsclient"
+alias rm="rm -I"
+alias python="python3"
+alias jekyll="bundle exec jekyll"
+
+alias ll='ls -alF'
+alias la='ls -A'
+alias l='ls -CF'

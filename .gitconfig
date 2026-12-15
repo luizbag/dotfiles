@@ -31,3 +31,7 @@
 	ignore = "!gi() { curl -sL https://www.gitignore.io/api/$@ ;}; gi"
 [init]
 	defaultBranch = main
+
+
+[includeIf "gitdir:~/codurance/dragonpass/"]
+        path = ~/.gitconfig-dragonpass
