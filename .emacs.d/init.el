@@ -77,7 +77,8 @@
  '(global-display-line-numbers-mode t)
  '(make-backup-files nil)
  '(menu-bar-mode nil)
- '(package-selected-packages)
+ '(package-selected-packages
+   '(rust-mode zenburn-theme wc-mode neotree markdown-mode magit better-defaults))
  '(tool-bar-mode nil)
  '(truncate-lines nil)
  '(vc-make-backup-files nil))
