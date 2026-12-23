@@ -2,9 +2,9 @@ version = 4
 final_space = true
 
 [transient_prompt]
-  foreground = 'white'
-  background = 'cyan'
-  template = '<transparent,cyan></>󱞫<cyan,transparent> </>'
+  foreground = 'cyan'
+  background = 'transparent'
+  template = ' 󱞫 '
 
 [[blocks]]
   type = 'rprompt'
@@ -81,6 +81,6 @@ final_space = true
   [[blocks.segments]]
     type = 'text'
     style = 'plain'
-    foreground = 'white'
-    background = 'cyan'
-    template = '<transparent,cyan></>󱞩<cyan,transparent></>'
+    foreground = 'cyan'
+    background = 'transparent'
+    template = ' 󱞩'
